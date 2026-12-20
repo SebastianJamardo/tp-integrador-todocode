@@ -1,4 +1,4 @@
-\# Sorteador de Supermercado
+# Sorteador de Supermercado
 
 
 
@@ -6,25 +6,25 @@ Aplicación de escritorio en Java Swing que genera los códigos ganadores del so
 
 
 
-> Proyecto final del curso de Java de TodoCode. Está basado en el tutorial de la academia (\[ver video](https://youtu.be/GB2gbKMvdUk)); la sección "Qué agregué" detalla lo que sumé por mi cuenta.
+> Proyecto final del curso de Java de TodoCode. Está basado en el tutorial de la academia ([ver video](https://youtu.be/GB2gbKMvdUk)); la sección "Qué agregué" detalla lo que sumé por mi cuenta.
 
 
 
-\## Capturas
+## Capturas
 
 
 
-!\[Pantalla principal](capturas/principal.png)
+![Pantalla principal](capturas/principal.png)
 
-!\[Sorteo realizado](capturas/sorteo.png)
-
-
-
-\## Qué hace
+![Sorteo realizado](capturas/sorteo.png)
 
 
 
-El usuario elige el mes del sorteo, escribe cuántos ganadores quiere y presiona \*\*Sortear\*\*. El programa llena una tabla con la posición de cada ganador y su código.
+## Qué hace
+
+
+
+El usuario elige el mes del sorteo, escribe cuántos ganadores quiere y presiona **Sortear**. El programa llena una tabla con la posición de cada ganador y su código.
 
 
 
@@ -32,19 +32,19 @@ Cada código tiene 8 dígitos y se arma con tres partes:
 
 
 
-\- \*\*Día (2 dígitos):\*\* aleatorio, respetando el máximo real del mes (28 para febrero, 30 para abril, junio, septiembre y noviembre, 31 para el resto).
+- **Día (2 dígitos):** aleatorio, respetando el máximo real del mes (28 para febrero, 30 para abril, junio, septiembre y noviembre, 31 para el resto).
 
-\- \*\*Mes (2 dígitos):\*\* el seleccionado en el desplegable.
+- **Mes (2 dígitos):** el seleccionado en el desplegable.
 
-\- \*\*Ticket (4 dígitos):\*\* aleatorio entre 1 y 9999, completado con ceros a la izquierda (ej. 5 pasa a ser 0005).
-
-
-
-El botón \*\*Limpiar\*\* vacía la tabla y el campo de cantidad, y vuelve el mes al primer valor.
+- **Ticket (4 dígitos):** aleatorio entre 1 y 9999, completado con ceros a la izquierda (ej. 5 pasa a ser 0005).
 
 
 
-\## Qué agregué sobre el tutorial
+El botón **Limpiar** vacía la tabla y el campo de cantidad, y vuelve el mes al primer valor.
+
+
+
+## Qué agregué sobre el tutorial
 
 
 
@@ -52,41 +52,41 @@ Validación de códigos repetidos: antes de insertar cada ganador, el programa r
 
 
 
-\## Tecnologías
+## Tecnologías
 
 
 
-\- Java 24
+- Java 24
 
-\- Java Swing (JComboBox, JTextField, JTable con DefaultTableModel)
+- Java Swing (JComboBox, JTextField, JTable con DefaultTableModel)
 
-\- NetBeans (proyecto Ant)
-
-
-
-\## Estructura
+- NetBeans (proyecto Ant)
 
 
 
-\- `igu`: ventana principal
-
-\- `logica`: clase de arranque del programa
-
-\- `persistencia`: sin implementar (el programa no guarda datos)
-
-\- `img`: íconos de la interfaz
+## Estructura
 
 
 
-\## Cómo ejecutarlo
+- `igu`: ventana principal
+
+- `logica`: clase de arranque del programa
+
+- `persistencia`: sin implementar (el programa no guarda datos)
+
+- `img`: íconos de la interfaz
 
 
 
-1\. Clonar el repositorio.
+## Cómo ejecutarlo
 
-2\. Abrir NetBeans y elegir File > Open Project, seleccionando la carpeta `TPintegrador`.
 
-3\. Ejecutar con Run Project (F6).
+
+1. Clonar el repositorio.
+
+2. Abrir NetBeans y elegir File > Open Project, seleccionando la carpeta `TPintegrador`.
+
+3. Ejecutar con Run Project (F6).
 
 
 
@@ -94,31 +94,31 @@ Requiere tener instalado un JDK 24 (con el que fue desarrollado).
 
 
 
-\## Limitaciones conocidas
+## Limitaciones conocidas
 
 
 
-\- No guarda los resultados: al cerrar el programa, el sorteo se pierde.
+- No guarda los resultados: al cerrar el programa, el sorteo se pierde.
 
-\- No valida la cantidad de ganadores: si se ingresan letras o números negativos, el botón Sortear no hace nada y no se muestra ningún aviso al usuario.
+- No valida la cantidad de ganadores: si se ingresan letras o números negativos, el botón Sortear no hace nada y no se muestra ningún aviso al usuario.
 
-\- Con cantidades muy grandes, el sorteo tarda bastante, porque cada código nuevo se compara contra todos los ya cargados.
-
-
-
-\## Créditos
+- Con cantidades muy grandes, el sorteo tarda bastante, porque cada código nuevo se compara contra todos los ya cargados.
 
 
 
-\- Proyecto base: tutorial de TodoCode.
-
-\- Los íconos fueron tomados de internet y no son de mi autoría.
+## Créditos
 
 
 
-\## Autor
+- Proyecto base: tutorial de TodoCode.
+
+- Los íconos fueron tomados de internet y no son de mi autoría.
 
 
 
-Sebastián Jamardo, \[GitHub](https://github.com/SebastianJamardo)
+## Autor
+
+
+
+Sebastián Jamardo, [GitHub](https://github.com/SebastianJamardo)
 
